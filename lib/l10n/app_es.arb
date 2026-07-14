@@ -1,0 +1,11 @@
+{
+  "healthDashboard": "Panel de Salud",
+  "bodyData": "Datos Corporales",
+  "calculateBmi": "Calcular IMC",
+  "validInputError": "Por favor ingresa datos válidos",
+  "weightHint": "Peso (kg)",
+  "heightHint": "Altura (cm)",
+  "ageHint": "Edad",
+  "male": "Hombre",
+  "female": "Mujer"
+}

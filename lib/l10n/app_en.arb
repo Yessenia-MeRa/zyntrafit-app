@@ -1,0 +1,11 @@
+{
+  "healthDashboard": "Health Dashboard",
+  "bodyData": "Body Data",
+  "calculateBmi": "Calculate BMI",
+  "validInputError": "Please enter a valid weight and height",
+  "weightHint": "Weight (kg)",
+  "heightHint": "Height (cm)",
+  "ageHint": "Age",
+  "male": "Male",
+  "female": "Female"
+}
